@@ -1,273 +1,410 @@
-📋 Table of Contents
+# 🤖 AI Resume Analyzer
 
-The Problem & Solution
+An AI-powered recruitment platform that analyzes resumes, evaluates candidate skills, and matches candidates with job descriptions using Google Gemini AI.
 
-Key Technical Achievements
+## 📋 Table of Contents
 
-Platform Modules
+- [Overview](#-overview)
+- [Problem Statement](#-problem-statement)
+- [Key Features](#-key-features)
+- [Platform Modules](#-platform-modules)
+- [Technology Stack](#-technology-stack)
+- [Project Structure](#-project-structure)
+- [Installation & Setup](#-installation--setup)
+- [Environment Variables](#-environment-variables)
+- [API Documentation](#-api-documentation)
+- [Deployment](#-deployment)
+- [Future Improvements](#-future-improvements)
 
-Core Features & Business Impact
+## 💡 Overview
 
-Comprehensive Tech Stack
+AI Resume Analyzer is a full-stack MERN application designed to simplify the recruitment process.
 
-Project Structure
+The platform uses Google Gemini AI to analyze PDF resumes and compare candidate profiles against job descriptions. It generates compatibility scores, identifies matching skills, highlights skill gaps, and provides actionable recruitment insights.
 
-Local Development Setup
+The application helps recruiters make faster and more informed hiring decisions through AI-powered resume screening and interactive analytics.
 
-Core API Architecture
+## 🎯 Problem Statement
 
-Platform Deployment
+Traditional recruitment involves manually reviewing hundreds of resumes to identify suitable candidates.
 
-Let's Connect
+This process is:
+- Time-consuming and repetitive.
+- Difficult to manage at scale.
+- Prone to inconsistent candidate evaluation.
+- Challenging when comparing technical skills with job requirements.
 
-💡 The Problem & Solution
+### Our Solution
 
-Traditional recruitment involves manually reading hundreds of resumes to find qualified candidates, leading to reviewer fatigue, inconsistency, and prolonged hiring cycles.
+AI Resume Analyzer automates the initial resume screening process.
 
-AI Resume Analyzer streamlines this by automating the initial screening phase. By combining a responsive user interface with Natural Language Processing (via Google Gemini AI), the platform reads resumes, compares them contextually against job descriptions, and outputs a compatibility score alongside actionable insights.
+Users can upload a resume and provide a job description. The AI engine analyzes the candidate's information and generates structured results, including:
 
-🚀 Key Technical Achievements
+- Resume compatibility score.
+- Matching technical and soft skills.
+- Missing or required skills.
+- Candidate strengths.
+- Improvement suggestions.
 
-Seamless AI Integration: Engineered a backend service that integrates @google/generative-ai to perform contextual analysis of unstructured PDF parsing data, mapping raw text to structured JSON assessments.
+## 🚀 Key Features
 
-High-Performance UI/UX: Built with React 19, Vite, and TailwindCSS 4, delivering responsive feedback through optimistic UI updates, Framer Motion animations, and custom skeleton loaders.
+- **AI Resume Analysis:** Analyzes PDF resumes using Google Gemini AI.
+- **ATS Compatibility Score:** Generates a percentage-based job compatibility score.
+- **Skill Gap Analysis:** Identifies matching and missing skills.
+- **Smart Job Finder:** Recommends relevant job opportunities based on candidate skills.
+- **Recruitment Dashboard:** Displays application statistics and hiring insights.
+- **Candidate Management:** Maintains a centralized talent pool.
+- **Job Management:** Create and manage job requisitions.
+- **Interactive Charts:** Visualizes recruitment data using Recharts.
+- **Responsive UI:** Supports different screen sizes.
+- **Dark Mode:** Provides a modern user experience.
 
-Actionable Data Visualization: Implemented dynamic recruitment dashboards using Recharts to present complex datasets (skills distribution, application volume trends) in an easily digestible format.
+## 🧭 Platform Modules
 
-Robust Full-Stack Architecture: Designed a scalable MERN stack application utilizing a clear separation of concerns (Controllers, Routes, Services) and RESTful endpoints.
+### 1. Dashboard & Analytics
 
-🧭 Platform Modules
+Provides an overview of recruitment activities.
 
-1. Dashboard & Analytics
+- Total applications.
+- Monthly application trends.
+- Top candidate skills.
+- Recruitment analytics.
+- Interactive charts.
 
-Executive view of real-time KPIs, monthly application trends, and AI-detected top skills designed for quick, data-driven decision-making.
+### 2. Intelligent Resume Analyzer
 
-2. Intelligent Resume Analyzer
+The main AI-powered module.
 
-The core AI engine. Upload a PDF resume and supply a job description. The system evaluates ATS compatibility, identifies skill gaps, and extracts core competencies dynamically.
+- Upload PDF resumes.
+- Enter job descriptions.
+- Extract resume text.
+- Analyze candidate qualifications.
+- Generate compatibility scores.
+- Identify skill gaps.
 
-3. Smart Job Finder
+### 3. Smart Job Finder
 
-AI-powered talent sourcing mapped from extracted candidate skills, featuring fluid hover animations, dynamic match score badges, and graceful empty-state handling.
+Helps candidates discover relevant job opportunities.
 
-4. Job Requisitions & Talent Pool
+- Skill-based job recommendations.
+- Candidate-job matching.
+- Dynamic match score badges.
+- Interactive job listings.
 
-Create active job postings and manage the centralized candidate database. View detailed AI analysis for any applicant in a single click.
+### 4. Job Requisitions
 
-✨ Core Features & Business Impact
+Allows recruiters to manage job openings.
 
-Feature
+- Create job postings.
+- Manage job requirements.
+- View available positions.
+- Organize recruitment requirements.
 
-Business Value
+### 5. Talent Pool
 
-🤖 Automated Screening
+Provides centralized candidate management.
 
-Saves hours of manual PDF review by rapidly evaluating candidate profiles.
+- View candidate profiles.
+- Access candidate information.
+- Review AI-generated analysis.
+- Manage applicant records.
 
-📊 Precision Match Scoring
+## ✨ Core Features & Business Impact
 
-Delivers structured, percentage-based compatibility scores to rank applicants quickly.
+| Feature | Business Value |
+|---|---|
+| Automated Screening | Reduces manual resume review |
+| AI Match Scoring | Helps compare candidates with job requirements |
+| Skill Gap Analysis | Identifies missing and matching skills |
+| Interactive Analytics | Supports data-driven recruitment |
+| Smart Job Finder | Helps discover relevant opportunities |
+| Candidate Management | Organizes applicant information |
+| Responsive UI | Improves accessibility and usability |
 
-🔍 Skill Gap Analysis
+## 🏗️ Technology Stack
 
-Highlights exact technical and soft skill matches to support consistent evaluation.
+### Frontend
 
-📈 Interactive Analytics
+| Technology | Purpose |
+|---|---|
+| React 19 | User interface development |
+| Vite 7 | Frontend build tool |
+| Tailwind CSS 4 | Styling and responsive design |
+| Framer Motion | UI animations |
+| Recharts | Data visualization |
+| SWR | Data fetching and caching |
+| React Router DOM 7 | Client-side routing |
 
-Visualizes application trends and candidate quality through a real-time dashboard.
+### Backend
 
-💼 Smart Job Sourcing
+| Technology | Purpose |
+|---|---|
+| Node.js | JavaScript runtime |
+| Express 5 | Backend framework |
+| MongoDB | Database |
+| Mongoose | Database object modeling |
+| Google Gemini AI | AI-powered resume analysis |
+| Multer | File uploads |
+| pdf-parse | PDF text extraction |
 
-Recommends relevant job openings based directly on a candidate's extracted profile.
+### Development Tools
 
-🎨 Modern UX/UI
+- Git & GitHub
+- VS Code
+- Postman
+- npm
 
-Built with an accessible, responsive interface featuring native Dark Mode support.
+## 📁 Project Structure
 
-🏗️ Comprehensive Tech Stack
-
-Frontend Architecture
-
-Framework: React 19 + Vite 7 (Fast HMR and optimized build times)
-
-Styling: TailwindCSS 4 (Utility-first, customized design system)
-
-Animations: Framer Motion (Orchestrating staggered page transitions)
-
-Data Visualization: Recharts (Interactive Area, Bar, and Doughnut charts)
-
-State & Data Fetching: SWR (Stale-while-revalidate for performant caching, syncing, and refetching)
-
-Routing: React Router DOM v7 (Client-side routing with optimized layouts)
-
-Backend Architecture
-
-Runtime & Framework: Node.js with Express 5
-
-Database Layer: MongoDB with Mongoose ODM (Includes mongodb-memory-server for zero-config local prototyping)
-
-AI Services: Google Generative AI SDK (@google/generative-ai)
-
-File Processing: Multer handling multipart/form-data & pdf-parse for text extraction
-
-📁 Project Structure
-
+```text
 ai-resume-analyzer/
-├── client/                  # React 19 + Vite Frontend
+│
+├── client/
+│   ├── public/
 │   ├── src/
-│   │   ├── components/      # Reusable UI components, charts & skeletons
-│   │   ├── pages/           # Dashboard, Resume Analyzer, Job Finder, Jobs, Candidates
-│   │   ├── services/        # API client & SWR fetchers
-│   │   └── App.jsx          # Routing & layout configuration
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── App.jsx
+│   ├── package.json
+│   └── vite.config.js
+│
+├── server/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── services/
+│   ├── server.js
 │   └── package.json
-├── server/                  # Node.js + Express 5 Backend
-│   ├── controllers/         # Request handlers for resumes, jobs & analytics
-│   ├── models/              # Mongoose schemas
-│   ├── routes/              # RESTful API route definitions
-│   ├── services/            # Gemini AI prompt & PDF parsing logic
-│   └── server.js            # Entry point & MongoDB connection
-└── README.md
+│
+├── screenshots/
+├── README.md
+└── .gitignore
+```
 
+## ⚙️ Installation & Setup
 
-🚀 Local Development Setup
+Follow these steps to run the project locally.
 
-The project runs locally out of the box using an automatic in-memory MongoDB instance—no external database setup required.
+### Prerequisites
 
-Prerequisites
+Make sure you have installed:
 
-Node.js (v18 or higher)
+- Node.js (v18 or higher)
+- npm (v9 or higher)
+- Git
+- Google Gemini API Key
 
-npm (v9 or higher)
+### Step 1: Clone the Repository
 
-Google Gemini API Key
-
-1. Clone the Repository
-
+```bash
 git clone https://github.com/1tsadityaraj/ai-resume-analyzer.git
+
 cd ai-resume-analyzer
+```
 
+### Step 2: Setup Backend
 
-2. Backend Setup & Run
+Navigate to the server directory:
 
+```bash
 cd server
+```
 
-# Install backend dependencies
+Install dependencies:
+
+```bash
 npm install
+```
 
+### Step 3: Configure Environment Variables
 
-Create a .env file inside the server/ directory:
+Create a `.env` file inside the `server` directory.
 
-macOS / Linux:
+**Windows PowerShell:**
 
-printf "PORT=5001\nGEMINI_API_KEY=your_google_gemini_api_key_here\n" > .env
-
-
-Windows (PowerShell):
-
+```powershell
 Set-Content -Path .env -Value "PORT=5001`nGEMINI_API_KEY=your_google_gemini_api_key_here"
+```
 
+Add your actual Gemini API key to the file.
 
-(Optional) Add MONGO_URI=your_mongodb_connection_string to .env if you want to connect to MongoDB Atlas instead of the automatic in-memory database.
+Get your API key here:
 
-Start the backend server:
+[Google AI Studio – Gemini API Key](https://aistudio.google.com/apikey)
 
+### Step 4: Start Backend Server
+
+```bash
 npm run dev
+```
 
+Backend URL:
 
-The API server will run at http://localhost:5001.
+```text
+http://localhost:5001
+```
 
-3. Frontend Setup & Run
+The project uses an in-memory MongoDB setup for local development. You can optionally configure MongoDB Atlas using a connection string if supported by the backend configuration.
 
-Open a new terminal window and navigate to the client folder:
+### Step 5: Setup Frontend
 
-cd ../client
+Open a new terminal and navigate to the client directory:
 
-# Install frontend dependencies
+```bash
+cd client
+```
+
+Install frontend dependencies:
+
+```bash
 npm install
+```
 
+Optionally create a `.env` file inside the `client` directory:
 
-(Optional) Create a .env file inside client/ if your backend runs on a custom port or URL:
-
+```env
 VITE_API_URL=http://localhost:5001
+```
 
+### Step 6: Start Frontend
 
-Start the React development server:
-
+```bash
 npm run dev
+```
 
+Open your browser:
 
-Open http://localhost:5173 in your browser to explore the platform.
+```text
+http://localhost:5173
+```
 
-🔌 Core API Architecture
+Your AI Resume Analyzer application should now be running locally.
 
-Production Base URL: https://ai-resume-analyzer-22f8.onrender.com
+## 🔐 Environment Variables
 
-Local Base URL: http://localhost:5001
+### Backend (`server/.env`)
 
-Method
+```env
+PORT=5001
+GEMINI_API_KEY=your_google_gemini_api_key
+MONGO_URI=your_mongodb_connection_string
+```
 
-Endpoint
+`MONGO_URI` is optional when using the automatic in-memory database.
 
-Description
+### Frontend (`client/.env`)
 
-Request Body / Query
+```env
+VITE_API_URL=http://localhost:5001
+```
 
-POST
+**Security Note:** Never expose your Gemini API key in frontend code or upload `.env` files to GitHub.
 
-/api/resume/analyze
+## 🔌 API Documentation
 
-Core AI Route: Uploads PDF, parses text, and queries Gemini for ATS matching.
+### Base URLs
 
-multipart/form-data (resume, jobDescription)
+**Local Backend:**
 
-GET
+```text
+http://localhost:5001
+```
 
-/api/candidates
+**Production Backend:**
 
-Retrieves the paginated talent pool database.
+```text
+https://ai-resume-analyzer-22f8.onrender.com
+```
 
-?page, ?limit
+### Available API Endpoints
 
-GET
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/resume/analyze` | Upload and analyze a resume |
+| GET | `/api/candidates` | Retrieve candidate records |
+| GET | `/api/job-finder` | Get job recommendations |
+| GET | `/api/analytics` | Retrieve dashboard analytics |
+| GET | `/api/jobs` | Retrieve job listings |
+| POST | `/api/jobs` | Create a job posting |
 
-/api/job-finder
+### Resume Analysis API
 
-Triggers the AI recommendation engine based on saved skills.
+**Endpoint:**
 
-?candidateId / skills
+```text
+POST /api/resume/analyze
+```
 
-GET
+**Request Type:** `multipart/form-data`
 
-/api/analytics
+**Parameters:**
 
-Aggregates and serves metrics for dashboard data visualization.
+- `resume` – Candidate resume in PDF format.
+- `jobDescription` – Job description text.
 
-—
+**Purpose:**
 
-GET / POST
+Uploads the resume, extracts its text, sends the relevant information to Gemini AI, and returns a structured resume analysis.
 
-/api/jobs
+## 🌍 Platform Deployment
 
-CRUD operations for managing job requisitions.
+The application is deployed using Render and Vercel.
 
-JSON (title, department, requirements)
+### Backend Deployment – Render
 
-🌍 Platform Deployment
+- Hosting: Render
+- Service Type: Web Service
+- Runtime: Node.js
+- Production API:
 
-This full-stack application is deployed and accessible online:
+https://ai-resume-analyzer-22f8.onrender.com/
 
-Backend Pipeline (Render)
+### Frontend Deployment – Vercel
 
-Live API URL: https://ai-resume-analyzer-22f8.onrender.com/
+- Hosting: Vercel
+- Framework: React + Vite
+- Deployment: GitHub integration
+- Live Application:
 
-Deployed as a managed Node web service with environment variables configured through Render's dashboard. (Note: On Render's free tier, the first request after inactivity typically takes ~30 seconds due to cold start.)
+https://client-blue-xi.vercel.app
 
-Frontend Pipeline (Vercel)
+**Note:** The Render free tier may experience cold starts after inactivity.
 
-Live Demo URL: https://client-blue-xi.vercel.app
+## 🔮 Future Improvements
 
-Deployed on Vercel's Edge Network for low-latency global access, integrated via GitHub for continuous deployment (CI/CD).
+Some possible improvements for future versions include:
 
-🤝 Let's Connect!
+- User authentication and role-based access.
+- More detailed ATS scoring and evaluation.
+- Support for additional resume formats.
+- Advanced candidate filtering.
+- Email notifications for recruitment updates.
+- Recruitment workflow automation.
+- More detailed analytics and reporting.
 
-I built this platform to showcase end-to-end architecture, API design, and responsive frontend engineering in a full-stack AI application. Feel free to explore the live demo, test the API endpoints, or reach out to collaborate!
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome!
+
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Commit your changes.
+5. Submit a pull request.
+
+## 📄 License
+
+Please refer to the repository's license information for usage and distribution terms.
+
+## 🤝 Let's Connect
+
+AI Resume Analyzer demonstrates the integration of modern frontend technologies, REST APIs, backend architecture, PDF processing, and Google Gemini AI.
+
+Explore the live application:
+
+**Live Demo:** https://client-blue-xi.vercel.app
+
+**GitHub Repository:** https://github.com/1tsadityaraj/ai-resume-analyzer
+
+If you find this project useful, consider giving it a ⭐ on GitHub!
